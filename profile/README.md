@@ -30,7 +30,7 @@
 | Platform | Focus | Description |
 | :--- | :--- | :--- |
 | **[LauguiBot](https://github.com/LauguiBot)** | `Bots` · `SaaS` · `FiveM & RedM` | Custom bots, community automation workflows, and unified web operations dashboard |
-| **[DsCloud](https://github.com/dscloudcompany)** | `Cloud VPS` · `Dedicated` · `Hosting` | High-performance, low-latency cloud infrastructure and application hosting |
+| **[DsCloud](https://github.com/dscloudcampany)** | `Cloud VPS` · `Dedicated` · `Hosting` | High-performance, low-latency cloud infrastructure and application hosting |
 | **Laugui AI Hub** | `AI` · `Agents` · `Orchestration` | Multi-model AI routing, autonomous operations, and intelligent developer tooling |
 | **LauguiCart** | `Commerce` · `Billing` | Automated digital storefronts, licensing, and instant service provisioning |
 
@@ -39,7 +39,10 @@
 - **Automation & Bots:** End-to-end Discord, FiveM, and RedM automation ecosystems with real-time telemetry and management.
 - **AI & Developer Platforms:** Autonomous agent pipelines, unified APIs, and modern SaaS dashboards.
 
-### Links
+### Links & Organizations
 - Website: https://lauguibot.com
 - Discord: https://discord.gg/vwKKHTRvqT
+- LauguiBot: https://github.com/LauguiBot
+- DsCloud: https://github.com/dscloudcampany
+- Founder: [@Kallew-Laugui-Bot](https://github.com/Kallew-Laugui-Bot)
 - Support: `support@lauguibot.com`
